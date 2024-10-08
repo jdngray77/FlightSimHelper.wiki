@@ -1,1 +1,1 @@
-Welcome to the FlightSimHelper wiki!
+Wiki is work in progress <3
